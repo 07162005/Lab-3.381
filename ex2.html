@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab3 -- Exercise 2</title>
+    </head>
+    <body>
+    <h1>JavaScript Lab Exercise 2</h1>
+    <script>
+        //2a
+        function add (n1, n2){
+            return n1+n2;
+        }
+        function subtract(n1,n2){
+            return n1-n2;
+        }
+       //2b
+        function addB(n1, n2=5){
+            return n1+n2;
+        }
+        function subtractB(n1,n2=5){
+            return n1-n2;
+        }
+        //2c
+        const addC = (n1, n2) => {return n1 + n2;};
+        const subtractC = (n1, n2) => {return n1 - n2;};
+        const multiplyC = (n1, n2) => {return n1 * n2;};
+        const divideC = (n1, n2) => {
+            if(n2!=0){
+                return n1 / n2;
+            }else{
+                console.log("error: divison by zero");
+            }
+        };
+        //2d
+        function calculator(n1, n2, op){
+            return op(n1, n2);
+        }
+    </script>
+</body>
+</html>
