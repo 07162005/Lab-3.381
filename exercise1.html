@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Lab3 -- Exercise 1</title>
+</head>
+<body>
+ <h1>JavaScript Lab Exercise 1</h1>
+ <script>
+var g = 3;
+let s = "s";
+const f = "l";
+
+let string1 = "Hello, World!";
+let string2 = "JavaScript is fun!";
+let len = string1.length;
+let fullstring = string1 + '' + string2;
+let newstring3 = string1.replace ("fun","awesome")
+
+const students = ["Alice", "Tom", "Charlie"]
+ const ages = [19, 21, 20]
+for (let i = 0; i < students.length; i++) {
+ let studentInfo = `My name is ${students[i]} and I am ${ages[i]} years old`;
+ console.log(studentInfo);
+ }
+
+ let now = new Date();
+console.log(now)
+console.log(now.toLocaleDateString("en-CA"));
+console.log(now.toLocaleDateString("en-US"));
+const yearName = now.getFullYear();
+console.log(now.getFullYear());
+const monthName = now.getMonth();
+console.log(now.getMonth());
+const weekdayName = now.toLocaleDateString("en-CA", {weekday: "long"});
+console.log(now.toLocaleDateString("en-CA", {weekday: "long"}));
+let extractedMonth = new Date().getMonth(); 
+
+let season;
+
+if (extractedMonth === 11 || extractedMonth === 0 || extractedMonth === 1) {
+    season = "Winter";
+} else if (extractedMonth >= 2 && extractedMonth <= 4) {
+    season = "Spring";
+} else if (extractedMonth >= 5 && extractedMonth <= 7) {
+    season = "Summer";
+} else if (extractedMonth >= 8 && extractedMonth <= 10) {
+    season = "Fall";
+} else {
+    season = "Unknown";
+}
+
+console.log(`The current season is: ${season}`);
+</script>
+</body>
+</html>
